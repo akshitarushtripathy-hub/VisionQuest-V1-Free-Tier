@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.vite/
+*.tsbuildinfo
+frontend/node_modules/
+frontend/dist/
+data/settings.json
+data/*.tmp
+*.pid
+*.log
+.runtime/

@@ -1,0 +1,11 @@
+"""WebSocket event names used by the desktop client."""
+
+SYSTEM_STATUS = "system.status"
+SESSION_HISTORY = "session.history"
+USER_ACCEPTED = "user.accepted"
+ASSISTANT_THINKING = "assistant.thinking"
+ASSISTANT_DELTA = "assistant.delta"
+ASSISTANT_MESSAGE = "assistant.message"
+ASSISTANT_READY = "assistant.ready"
+ASSISTANT_ERROR = "assistant.error"
+ASSISTANT_MODEL_CHANGED = "assistant.model_changed"
